@@ -563,7 +563,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "matrix-display.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -689,6 +689,12 @@
           "group_by": true,
           "label": "IPN",
           "name": "IPN",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "LCSC",
+          "name": "LCSC",
           "show": true
         }
       ],
