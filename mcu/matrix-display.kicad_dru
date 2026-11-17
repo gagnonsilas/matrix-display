@@ -1,0 +1,34 @@
+(version 1)
+(rule "Clearance: pad to pad (JLC)"
+	(layer outer)
+	(condition "(A.Type == 'Pad') && (B.Type == 'Pad') && A.Net != B.Net")	
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Clearance: pad to track (JLC)"
+	(layer outer)
+	(condition "(A.Type == 'Pad') && (B.Type == 'Track') && A.Net != B.Net")	
+	(constraint clearance (min 0.1mm))
+)
+
+(rule "Clearance: track to PTH (JLC)"
+	(layer outer)
+	(condition "A.isPlated() && B.Type == 'track' && A.Net != B.Net && A.Type != 'Via'")
+	(constraint hole_clearance (min 0.33mm))
+)
+
+(rule "Clearance: track to Via (JLC)"
+	(layer outer)
+	(condition "A.isPlated() && B.Type == 'track' && A.Net != B.Net && A.Type == 'Via'")
+	(constraint hole_clearance (min 0.2mm))
+)
+
+(rule "Drill: via hole (JLC)"
+	(condition "A.Type == 'Via'")
+	(constraint hole_size (min 0.15mm) )
+) 
+
+(rule "Drill: PTH drill (JLC)"
+	(condition "A.Type != 'Via'")
+	(constraint hole_size (min 0.15mm) )
+) 

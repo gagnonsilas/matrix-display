@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "gfr") (type "KiCad") (uri "${GFR_COMMON}/gfr.kicad_sym") (options "") (descr ""))
+)
