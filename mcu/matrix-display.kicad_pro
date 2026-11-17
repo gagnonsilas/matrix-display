@@ -740,17 +740,13 @@
         "uuid": "40196db5-7745-449b-a418-c9d99797ff37"
       }
     ],
-    "used_designators": "#PWR1-29,#PWR44-52,#PWR54-55,#PWR59-60,#PWR78,#PWR97,#PWR101-111,C1-15,C17-28,C34-35,D1-579,J1-2,J9,R1-49,TP1-2,U1-7,U10,Y1-2",
+    "used_designators": "#PWR1-29,#PWR44-52,#PWR54-55,#PWR59-60,#PWR78,#PWR97,#PWR101-111,C1-15,C17-28,C34-35,D1-579,J1-6,J9,R1-49,TP1-2,U1-7,U10,Y1-2",
     "variants": []
   },
   "sheets": [
     [
       "40196db5-7745-449b-a418-c9d99797ff37",
       "matrix-display"
-    ],
-    [
-      "d22d084f-bfd7-486e-8bb3-9f4791eb017b",
-      "led-matrix"
     ]
   ],
   "text_variables": {},
